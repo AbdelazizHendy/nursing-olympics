@@ -1,1 +1,3 @@
-# nursing-olympics
+# Nursing Olympics
+
+Password-protected training quiz.
